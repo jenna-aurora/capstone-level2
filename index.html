@@ -7,70 +7,114 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
   </head>
   <body class="">
-    <header class="">
-      <nav>
-        <a href="#" class="">Name of business</a>
-        <ul class="">
-          <li><a href="#home" class="hoover:">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
+    <header class="bg-blue-700 text-white shadow-md">
+      <nav class="max-w-6xl mx-auto flex justify-between items-center p-4">
+        <a href="#" class="text-2xl font-bold">Name of Business</a>
+
+        <ul class="flex gap-6">
+          <li><a href="#home" class="hover:text-yellow-300">Home</a></li>
+          <li><a href="#about" class="hover:text-yellow-300">About</a></li>
+          <li><a href="#contact" class="hover:text-yellow-300">Contact</a></li>
         </ul>
       </nav>
     </header>
     <main>
       <!-- hero section -->
-      <section>
-        <div>
-          <p>Section 1</p>
-          <h1>Heading 1</h1>
-          <a href="#home">Learn More</a>
+      <section
+        id="home"
+        class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center py-24 px-6"
+      >
+        <div class="max-w-4xl mx-auto">
+          <p class="uppercase tracking-widest text-yellow-300">Section 1</p>
+
+          <h1 class="text-5xl font-bold mb-6">Welcome to Our Business</h1>
+
+          <p class="text-lg mb-8">
+            We provide professional solutions to help your business grow.
+          </p>
+
+          <a
+            href="#about"
+            class="bg-white text-blue-700 px-6 py-3 rounded-lg font-semibold hover:bg-gray-200"
+          >
+            Learn More
+          </a>
         </div>
       </section>
       <!-- 1st section -->
-      <section>
-        <div>
-          <p>Section 2</p>
-          <h2>Heading 2</h2>
-          <a href="#about">Learn More</a>
-          <!-- card 1 -->
-          <article class="">
-            <h3>Card 1</h3>
-            <img src="https://via.placeholder.com/150" alt="Card 1" />
-            <p>Card 1 content</p>
-          </article>
+      <section id="about" class="py-20 px-6 bg-gray-100">
+        <div class="max-w-6xl mx-auto text-center">
+          <p class="text-blue-600 font-semibold">Section 2</p>
+
+          <h2 class="text-4xl font-bold mb-12">Our Services</h2>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-3">Card 1</h3>
+
+            <p class="text-gray-600">Card 1 content</p>
+          </div>
           <!-- card 2 -->
-          <article class="">
-            <h3>Card 2</h3>
-            <img src="https://via.placeholder.com/150" alt="Card 2" />
-            <p>Card 2 content</p>
-          </article>
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-3">Card 1</h3>
+
+            <p class="text-gray-600">Card 1 content</p>
+          </div>
           <!-- card 3 -->
-          <article class="">
-            <h3>Card 3</h3>
-            <img src="https://via.placeholder.com/150" alt="Card 3" />
-            <p>Card 3 content</p>
-          </article>
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-3">Card 1</h3>
+
+            <p class="text-gray-600">Card 1 content</p>
+          </div>
         </div>
       </section>
       <!-- 2nd section -->
-      <section>
-        <div>
-          <p>Section 3</p>
-          <h2>Heading 3</h2>
-          <a href="#contact">Learn More</a>
+      <section id="contact" class="py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+          <p class="text-blue-600 font-semibold">Section 3</p>
+
+          <h2 class="text-4xl font-bold mb-6">Why Choose Us?</h2>
+
+          <p class="text-gray-700 mb-8">
+            We focus on quality, service, and customer satisfaction.
+          </p>
+
+          <a
+            href="#chat"
+            class="bg-blue-700 text-white px-6 py-3 rounded-lg hover:bg-blue-800"
+          >
+            Learn More
+          </a>
         </div>
-  <section id="chat">
-        <div>
-          <p>Section 3</p>
-          <h2>Ask our AI helper</h2>
-        </div>
-        <div class="p-6">
-            <div id="messages"></div>
-            <div id="status"></div>
-        <div>
-            <input type="text" id="question" placeholder="Type your question here..." class="border p-2 w-full" />
-            <button id="ask-btn">Ask</button>
-        </div>
+      </section>
+      <!-- AI Chat section -->
+      <section id="chat" class="bg-slate-900 text-white py-20">
+        <div class="max-w-3xl mx-auto px-6">
+          <h2 class="text-4xl font-bold text-center mb-8">Ask Our AI Helper</h2>
+
+          <div class="bg-white text-black rounded-lg p-6 shadow-lg">
+            <div
+              id="messages"
+              class="border rounded p-4 h-60 overflow-y-auto mb-4"
+            ></div>
+
+            <div id="status" class="text-sm text-gray-500 mb-2"></div>
+
+            <div class="flex gap-2">
+              <input
+                type="text"
+                id="question"
+                placeholder="Type your question here..."
+                class="flex-1 border rounded p-3"
+              />
+
+              <button
+                id="ask-btn"
+                class="bg-blue-700 text-white px-5 rounded hover:bg-blue-800"
+              >
+                Ask
+              </button>
+            </div>
+          </div>
         </div>
       </section>
     </main>
