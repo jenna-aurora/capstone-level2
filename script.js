@@ -74,3 +74,15 @@ async function askUs() {
 }
 
 askButton.addEventListener("click", askUs);
+
+// Theme toggle functionality (dark mode)(g)
+const themeButton = document.getElementById("theme-btn");
+
+themeButton.addEventListener("click", () => {
+  document.body.classList.toggle("dark");
+  if (document.body.classList.contains("dark")) {
+    themeButton.textContent = "☀️ Light Mode";
+  } else {
+    themeButton.textContent = "🌙 Dark Mode";
+  }
+});

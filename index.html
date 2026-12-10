@@ -5,8 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Capstone-level2</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+    <style type="text/tailwindcss">
+      @custom-variant dark (&:where(.dark, .dark *));
+    </style>
   </head>
-  <body class="">
+  <body class="dark bg-white text-gray-900 dark:bg-slate-900 dark:text-white">
     <header class="bg-blue-700 text-white shadow-md">
       <nav class="max-w-6xl mx-auto flex justify-between items-center p-4">
         <a href="#" class="text-2xl font-bold">HealthTech Solutions</a>
@@ -16,13 +19,21 @@
           <li><a href="#about" class="hover:text-yellow-300">About</a></li>
           <li><a href="#contact" class="hover:text-yellow-300">Contact</a></li>
         </ul>
+         <button
+    id="theme-btn"
+    class="bg-white text-blue-700 px-4 py-2 rounded-lg font-semibold hover:bg-gray-200"
+  >
+    🌙 Dark Mode
+  </button>
+</nav>
+
       </nav>
     </header>
     <main>
       <!-- hero section -->
       <section
         id="home"
-        class="bg-gradient-to-r from-blue-700 to-cyan-500 text-white py-24 text-center"
+        class="bg-gradient-to-r from-blue-700 to-cyan-500 dark:from-slate-900 dark:to-slate-700 text-white py-24 text-center"
       >
         <div class="max-w-4xl mx-auto px-6">
           <h1 class="text-5xl font-bold mb-6">HealthTech Solutions</h1>
@@ -46,7 +57,7 @@
         </div>
       </section>
       <!-- 1st section -->
-      <section id="about" class="py-20 px-6 bg-gray-100">
+      <section id="about" class="py-20 px-6 bg-white dark:bg-slate-900">
         <div class="max-w-6xl mx-auto text-center">
           <p class="text-blue-600 font-semibold">
             HealthTech Solutions is dedicated to helping healthcare providers
@@ -60,48 +71,48 @@
           <h2 class="text-4xl font-bold mb-12">About Us</h2>
 
           <div class="grid md:grid-cols-3 gap-8">
-            <div class="bg-white rounded-xl shadow-lg p-6">
+            <div class="bg-white dark:bg-slate-700 rounded-xl shadow-lg p-6">
               <h3 class="text-2xl font-semibold mb-3 text-blue-700">
                 Medical Websites
               </h3>
-              <p class="text-gray-600">
+              <p class="text-gray-600 dark:text-gray-300">
                 Responsive healthcare websites designed to connect patients with
                 providers.
               </p>
             </div>
 
-            <div class="bg-white rounded-xl shadow-lg p-6">
+            <div class="bg-white dark:bg-slate-700 rounded-xl shadow-lg p-6">
               <h3 class="text-2xl font-semibold mb-3 text-blue-700">
                 Patient Portals
               </h3>
-              <p class="text-gray-600">
+              <p class="text-gray-600 dark:text-gray-300">
                 Secure access to appointments, records, and patient
                 communications.
               </p>
             </div>
 
-            <div class="bg-white rounded-xl shadow-lg p-6">
+            <div class="bg-white dark:bg-slate-700 rounded-xl shadow-lg p-6">
               <h3 class="text-2xl font-semibold mb-3 text-blue-700">
                 AI Assistants
               </h3>
-              <p class="text-gray-600">
+              <p class="text-gray-600 dark:text-gray-300">
                 Intelligent chatbots that help patients get answers quickly and
                 efficiently.
               </p>
             </div>
           </div>
           <!-- 2nd section -->
-          <section id="contact" class="py-20 px-6 bg-white">
+          <section id="contact" class="py-20 px-6 bg-white dark:bg-slate-900">
             <div class="max-w-4xl mx-auto text-center">
               <h2 class="text-4xl font-bold mb-6">Contact Us</h2>
 
-              <p class="text-lg text-gray-600 mb-8">
+              <p class="text-lg text-gray-600 dark:text-gray-300 mb-8">
                 Ready to transform your healthcare organization with technology?
                 We'd love to hear from you.
               </p>
 
-              <p class="text-xl mb-2">📧 info@healthtechsolutions.com</p>
-              <p class="text-xl">📞 (555) 123-4567</p>
+              <p class="text-xl mb-2 dark:text-white">📧 info@healthtechsolutions.com</p>
+              <p class="text-xl dark:text-white">📞 (555) 123-4567</p>
             </div>
           </section>
           <section id="why-us" class="bg-blue-700 text-white py-20">
@@ -120,7 +131,7 @@
             </div>
           </section>
 
-          <p class="text-gray-700 mb-8">
+          <p class="text-gray-700 dark:text-gray-300">
             We focus on quality, service, and customer satisfaction.
           </p>
 
@@ -133,7 +144,7 @@
         </div>
       </section>
       <!-- AI Chat section -->
-      <section id="chat" class="bg-slate-900 text-white py-20">
+      <section id="chat" class="bg-slate-900 dark:bg-black text-white py-20">
         <div class="max-w-3xl mx-auto px-6">
           <h2 class="text-4xl font-bold text-center mb-8">Ask Our AI Helper</h2>
 
