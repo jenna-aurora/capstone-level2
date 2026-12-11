@@ -86,3 +86,15 @@ themeButton.addEventListener("click", () => {
     themeButton.textContent = "🌙 Dark Mode";
   }
 });
+
+// Quick question buttons
+const quickButtons = document.querySelectorAll(".quick-question");
+
+quickButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    questionBox.value = button.textContent.trim();
+
+    // Trigger the Ask button automatically
+    askButton.click();
+  });
+});

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Capstone-level2</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+    <!-- challenge G: Dark mode support -->
     <style type="text/tailwindcss">
       @custom-variant dark (&:where(.dark, .dark *));
     </style>
@@ -155,22 +156,45 @@
             ></div>
 
             <div id="status" class="text-sm text-gray-500 mb-2"></div>
+            <!-- Quick Questions -->
+<div class="mb-4">
+  <p class="font-semibold mb-2">Popular Questions:</p>
 
-            <div class="flex gap-2">
-              <input
-                type="text"
-                id="question"
-                placeholder="Type your question here..."
-                class="flex-1 border rounded p-3"
-              />
+  <div class="flex flex-wrap gap-2">
+    <button class="quick-question bg-blue-100 hover:bg-blue-200 px-3 py-2 rounded">
+      What services do you offer?
+    </button>
 
-              <button
-                id="ask-btn"
-                class="bg-blue-700 text-white px-5 rounded hover:bg-blue-800"
-              >
-                Ask
-              </button>
-            </div>
+    <button class="quick-question bg-blue-100 hover:bg-blue-200 px-3 py-2 rounded">
+      How can AI help hospitals?
+    </button>
+
+    <button class="quick-question bg-blue-100 hover:bg-blue-200 px-3 py-2 rounded">
+      Tell me about patient portals.
+    </button>
+
+    <button class="quick-question bg-blue-100 hover:bg-blue-200 px-3 py-2 rounded">
+      How do I contact you?
+    </button>
+  </div>
+</div>
+
+<!-- Input Area -->
+<div class="flex gap-2">
+  <input
+    type="text"
+    id="question"
+    placeholder="Type your question here..."
+    class="flex-1 border rounded p-3"
+  />
+
+  <button
+    id="ask-btn"
+    class="bg-blue-700 text-white px-5 rounded hover:bg-blue-800"
+  >
+    Ask
+  </button>
+</div>
           </div>
         </div>
       </section>
